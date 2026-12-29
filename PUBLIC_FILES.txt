@@ -38,3 +38,6 @@ tests/fixtures/fake_consult.py
 tests/test_consult.py
 tests/test_package.py
 tests/test_weekly.py
+.github/ISSUE_TEMPLATE/feature_request.md
+SECURITY.md
+CODE_OF_CONDUCT.md
