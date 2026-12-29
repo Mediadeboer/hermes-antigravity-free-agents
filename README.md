@@ -1,18 +1,18 @@
 # ⚡ Hermes × Antigravity — Free AI Backup for Your Agents
 
-[![Offline checks](https://github.com/MarketingBoer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml/badge.svg)](https://github.com/MarketingBoer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml)
+[![Offline checks](https://github.com/Mediadeboer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml/badge.svg)](https://github.com/Mediadeboer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-c6f76b)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab)](#try-the-kit-offline)
-[![Star on GitHub](https://img.shields.io/github/stars/MarketingBoer/hermes-antigravity-free-agents?style=social)](https://github.com/MarketingBoer/hermes-antigravity-free-agents/stargazers)
+[![Star on GitHub](https://img.shields.io/github/stars/Mediadeboer/hermes-antigravity-free-agents?style=social)](https://github.com/Mediadeboer/hermes-antigravity-free-agents/stargazers)
 
 ![Hermes × Antigravity. Free AI backup for your agents. Native CLI, quota checks, MIT.](docs/social-preview.svg)
 
 **Let your Hermes agents get a second opinion through Google Antigravity's free model allowance.**
 Code reviews, debugging ideas, and independent design feedback through the official `agy` CLI.
 
-[**Get started →**](docs/HERMES-AGY.md) · [Free models & limits](docs/FREE-MODELS.md) · [Latest release](https://github.com/MarketingBoer/hermes-antigravity-free-agents/releases/latest) · [Questions & ideas](https://github.com/MarketingBoer/hermes-antigravity-free-agents/discussions)
+[**Get started →**](docs/HERMES-AGY.md) · [Free models & limits](docs/FREE-MODELS.md) · [Latest release](https://github.com/Mediadeboer/hermes-antigravity-free-agents/releases/latest) · [Questions & ideas](https://github.com/Mediadeboer/hermes-antigravity-free-agents/discussions)
 
-**Useful to you? [Star this repository](https://github.com/MarketingBoer/hermes-antigravity-free-agents) to help other Hermes builders find it.**
+**Useful to you? [Star this repository](https://github.com/Mediadeboer/hermes-antigravity-free-agents) to help other Hermes builders find it.**
 
 ### New in v0.2.0
 
@@ -89,7 +89,7 @@ Use Linux and Python 3.11 or newer.
 No account, credentials, dependency installation, or live agent is needed for these checks.
 
 ```sh
-git clone https://github.com/MarketingBoer/hermes-antigravity-free-agents.git
+git clone https://github.com/Mediadeboer/hermes-antigravity-free-agents.git
 cd hermes-antigravity-free-agents
 python3 scripts/demo.py
 python3 -m unittest discover -s tests -v
@@ -173,9 +173,9 @@ Independent community kit. No official affiliation is claimed.
 ## Help other builders find it
 
 - **Star** the repository if the workflow is useful to you.
-- **Share** the [project page](https://marketingboer.github.io/hermes-antigravity-free-agents/) with another Hermes user.
-- **Ask or suggest** in [Discussions](https://github.com/MarketingBoer/hermes-antigravity-free-agents/discussions).
-- **Report a reproducible bug** through [Issues](https://github.com/MarketingBoer/hermes-antigravity-free-agents/issues/new/choose).
+- **Share** the [project page](https://mediadeboer.github.io/hermes-antigravity-free-agents/) with another Hermes user.
+- **Ask or suggest** in [Discussions](https://github.com/Mediadeboer/hermes-antigravity-free-agents/discussions).
+- **Report a reproducible bug** through [Issues](https://github.com/Mediadeboer/hermes-antigravity-free-agents/issues/new/choose).
 - **Contribute** a small improvement using the [contribution guide](CONTRIBUTING.md).
 
 ### FAQ
