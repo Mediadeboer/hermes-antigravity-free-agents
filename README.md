@@ -14,10 +14,11 @@ Code reviews, debugging ideas, and independent design feedback through the offic
 
 **Useful to you? [Star this repository](https://github.com/Mediadeboer/hermes-antigravity-free-agents) to help other Hermes builders find it.**
 
+**Free models rechecked on 2026-12-31.** According to Google's [model availability table](https://antigravity.google/docs/models), Gemini Helium (default) and Gemini Hydrogen are available on the free plan.
+
 ### New in v0.2.0
 
 - **A token-free role check.** Before any quota or model use, the adapters confirm that AGY lists the role, and stop with a clear reason if it does not.
-- **Free models rechecked on 18 November 2026.** Gemini 3.8 Flash is the free choice now that the third-party models leave the free tier.
 - **Templates in AGY's official agent layout**, with a `# System Prompt` section. Roles from v0.1.0 keep working.
 
 Upgrading from v0.1.0? See the [changelog](CHANGELOG.md).
@@ -31,24 +32,24 @@ HQ gets the answer back and keeps control of the work.
 
 **No separate model API key. No paid AGY subscription required for the free tier. No fee from this kit.**
 
-> Ask Flash High to challenge this design.
+> Ask Gemini Helium on High to challenge this design.
 >
-> Have Flash find the first bug in this function.
+> Have Gemini Helium find the first bug in this function.
 >
 > Give me a second opinion before I change this code.
 
 These are example requests after you install the optional Hermes skill.
 The kit connects Hermes to the official AGY CLI. It does not replace Hermes' own primary model.
 
-### Free models, checked 18 November 2026
+### Free models, checked 2026-12-31
 
-| Gemini 3.8 Flash level | Use it for |
+| Gemini Helium or Gemini Hydrogen level | Use it for |
 | --- | --- |
-| **Flash Low** | A short explanation or a routine evidence summary |
-| **Flash Medium** | A first code review or a regression-test idea |
-| **Flash High** | An independent design opinion or a hard debugging question |
+| **Low** | A short explanation or a routine evidence summary |
+| **Medium** | A first code review or a regression-test idea |
+| **High** | An independent design opinion or a hard debugging question |
 
-Google's [current model table](https://antigravity.google/docs/models) marks Claude Opus 4.6, Claude Sonnet 4.6, and GPT-OSS 120B for removal from the free tier on **18 November 2026**.
+On 2026-12-31, Google's [current model table](https://antigravity.google/docs/models) lists **Gemini Helium** and **Gemini Hydrogen** for **Free & Google AI Plus**. Gemini Helium is the default model for Free users.
 The adapter checks your live model list before every consultation.
 Use the models your free account actually offers today.
 The suggested uses above are workflow choices, not benchmark results.
@@ -110,7 +111,7 @@ You keep your existing Hermes profile, terminal tool, and AGY login.
 The manual adapter accepts JSON through stdin:
 
 ```sh
-python3 scripts/consult.py --model gemini-3.8-flash-low --workspace /absolute/path/to/agy-workspace < examples/consultation.json
+python3 scripts/consult.py --model gemini-helium-xhigh --workspace /absolute/path/to/agy-workspace < examples/consultation.json
 ```
 
 Prepare the workspace first. Choose a model from your current `agy models` list.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Documentation update — 2026-12-31
+
+- The current documentation now lists Gemini Helium and Gemini Hydrogen as the free models, according to https://antigravity.google/docs/models. Earlier release entries below describe the situation at the time of those releases.
+
 ## v0.2.0 — 2026-11-18
 
 ### Added

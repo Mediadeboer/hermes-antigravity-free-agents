@@ -71,9 +71,8 @@ This run proves one native adapter invocation, not model correctness or invoice 
 The optional Hermes skill was reviewed through a separate instruction-following scenario.
 It was not installed into a live Hermes profile or exercised by a real HQ turn.
 
-The [free model guide](FREE-MODELS.md) records the official pricing and availability sources checked on 2026-11-18.
-The three third-party free-tier models are marked for removal on 2026-11-18. Google moved that date from 2026-11-02.
-This package makes no continuing availability promise for them.
+The [free model guide](FREE-MODELS.md) records the official pricing and availability sources checked on 2026-12-31.
+At that check, Gemini Helium and Gemini Hydrogen were available on the free plan. This package makes no continuing availability promise.
 
 ## Public offline CI
 
