@@ -1,6 +1,6 @@
 # Free AGY models for Hermes
 
-Checked against Google's public pricing page and model table on 2026-11-18.
+Checked against Google's public pricing page and model table on 2026-12-31 (https://antigravity.google/docs/models).
 
 ## What is free
 
@@ -15,27 +15,17 @@ Your existing Hermes host and its own primary model remain separate from AGY's f
 
 ## Current free model choices
 
-The official model table lists these models for **Free & Google AI Plus**:
+Checked on **2026-12-31** against the official [Antigravity model availability table](https://antigravity.google/docs/models). For **Free & Google AI Plus**, Google lists:
 
-| Model | Observed CLI identifier | Free availability |
+| Model | Free & Google AI Plus | Notes |
 | --- | --- | --- |
-| Gemini 3.8 Flash Low | `gemini-3.8-flash-low` | Listed for the free tier |
-| Gemini 3.8 Flash Medium | `gemini-3.8-flash-medium` | Listed for the free tier |
-| Gemini 3.8 Flash High | `gemini-3.8-flash-high` | Listed for the free tier |
-| Claude Opus 4.6 Thinking | `claude-opus-4-6-thinking` | Marked for removal on **2026-11-18** |
-| Claude Sonnet 4.6 Thinking | `claude-sonnet-4-6` | Marked for removal on **2026-11-18** |
-| GPT-OSS 120B Medium | `gpt-oss-120b-medium` | Marked for removal on **2026-11-18** |
+| **Gemini Helium** | Available (default) | Default model for Free, Google AI Plus, and standard Google AI Pro trial accounts; supports `Low`, `Medium`, `High` (default), and `Extra` (`xhigh`) thinking levels. |
+| **Gemini Hydrogen** | Available | Available on all plans; supports `Low`, `Medium`, `High`, and `Extra` thinking levels. |
 
-Google moved the removal date of the three third-party models from 2026-11-02 to 2026-11-18.
-After that date, plan on **Gemini 3.8 Flash** as the free choice.
-An account may still list a removed model for a while. Treat the official table as the eligibility source.
+Models previously listed on the free tier — including **Gemini 3.8 Flash** (now Enterprise-only in the official table) and the third-party Claude / GPT-OSS entries removed in November 2026 — are no longer listed under **Free & Google AI Plus**.
 
-The identifiers were observed in one installed AGY 1.5.9 account on 2026-11-18.
-Run `agy models` in your own account before choosing an identifier.
-The consultation adapter repeats this check before every analysis.
-
-Google's model table lists Gemini 4 and Claude 5.5 models under paid plans.
-This kit does not label those models free or select them automatically.
+Run `agy models` in your own installed AGY CLI account to see the exact CLI model identifiers currently active for your account.
+The consultation adapter repeats this availability check before every analysis and never silently falls back to a paid-only model (such as Gemini Neon, Gemini Carbon, Orchestrator, or Claude 5.5).
 
 ## Make the allowance useful
 
