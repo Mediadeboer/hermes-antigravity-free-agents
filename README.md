@@ -14,10 +14,11 @@ Code reviews, debugging ideas, and independent design feedback through the offic
 
 **Useful to you? [Star this repository](https://github.com/Mediadeboer/hermes-antigravity-free-agents) to help other Hermes builders find it.**
 
+**Free models rechecked on 2026-12-31.** According to Google's [model availability table](https://antigravity.google/docs/models), Gemini Helium (default) and Gemini Hydrogen are available on the free plan.
+
 ### New in v0.2.0
 
 - **A token-free role check.** Before any quota or model use, the adapters confirm that AGY lists the role, and stop with a clear reason if it does not.
-- **Free models rechecked on 2026-12-31.** According to Google's [model availability table](https://antigravity.google/docs/models), Gemini Helium (default) and Gemini Hydrogen are available on the free plan.
 - **Templates in AGY's official agent layout**, with a `# System Prompt` section. Roles from v0.1.0 keep working.
 
 Upgrading from v0.1.0? See the [changelog](CHANGELOG.md).
