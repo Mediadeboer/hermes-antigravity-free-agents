@@ -3,7 +3,7 @@
 [![Offline checks](https://github.com/Mediadeboer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml/badge.svg)](https://github.com/Mediadeboer/hermes-antigravity-free-agents/actions/workflows/offline-checks.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-c6f76b)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab)](#try-the-kit-offline)
-[![Star on GitHub](https://img.shields.io/github/stars/Mediadeboer/hermes-antigravity-free-agents?style=social)](https://github.com/Mediadeboer/hermes-antigravity-free-agents/stargazers)
+[![Star on GitHub](https://img.shields.io/github/stars/Mediadeboer/hermes-antigravity-free-agents?style=social)](https://github.com/Mediadeboer/hermes-antigravity-free-agents)
 
 ![Hermes × Antigravity. Free AI backup for your agents. Native CLI, quota checks, MIT.](docs/social-preview.svg)
 
