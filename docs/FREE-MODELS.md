@@ -22,18 +22,18 @@ Checked on **2026-12-31** against the official [Antigravity model availability t
 | **Gemini Helium** | Available (default) | Default model for Free, Google AI Plus, and standard Google AI Pro trial accounts; supports `Low`, `Medium`, `High` (default), and `Extra` (`xhigh`) thinking levels. |
 | **Gemini Hydrogen** | Available | Available on all plans; supports `Low`, `Medium`, `High`, and `Extra` thinking levels. |
 
-Models previously listed on the free tier — including **Gemini 3.8 Flash** (now Enterprise-only in the official table) and the third-party Claude / GPT-OSS entries removed in November 2026 — are no longer listed under **Free & Google AI Plus**.
+Earlier Gemini Flash models are now Enterprise-only in the official table. The previously listed third-party Claude / GPT-OSS models are also no longer listed under **Free & Google AI Plus**.
 
 Run `agy models` in your own installed AGY CLI account to see the exact CLI model identifiers currently active for your account.
 The consultation adapter repeats this availability check before every analysis and never silently falls back to a paid-only model (such as Gemini Neon, Gemini Carbon, Orchestrator, or Claude 5.5).
 
 ## Make the allowance useful
 
-Choose a Flash level for one concrete question:
+Choose a Gemini Helium or Gemini Hydrogen thinking level for one concrete question:
 
-- Use **Flash Low** for a short explanation or a routine evidence summary.
-- Use **Flash Medium** for a first code review or a regression-test idea.
-- Use **Flash High** for an independent design opinion or a difficult debugging question.
+- Use **Low** for a short explanation or a routine evidence summary.
+- Use **Medium** for a first code review or a regression-test idea.
+- Use **High** for an independent design opinion or a difficult debugging question.
 
 These are workflow choices, not measured model rankings.
 HQ supplies the context and reviews the result.

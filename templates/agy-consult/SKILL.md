@@ -1,6 +1,6 @@
 ---
 name: agy-consult
-description: Use when Hermes needs free AGY advice, a Gemini Flash second opinion, or a focused Antigravity review.
+description: Use when Hermes needs free AGY advice, a Gemini Helium or Gemini Hydrogen second opinion, or a focused Antigravity review.
 ---
 # Ask AGY from Hermes
 

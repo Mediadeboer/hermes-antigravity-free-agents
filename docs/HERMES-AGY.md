@@ -34,11 +34,11 @@ agy models
 ```
 
 Choose an identifier from that result.
-The following command uses the Flash Low identifier observed during release preparation.
+The following command uses the Gemini Helium Extra identifier documented by Google on 2026-12-31. Choose a lower thinking level from your current model list for shorter questions.
 Replace the workspace argument with your chosen absolute path.
 
 ```sh
-python3 scripts/consult.py --model gemini-3.8-flash-low --workspace /absolute/path/to/agy-workspace < examples/consultation.json
+python3 scripts/consult.py --model gemini-helium-xhigh --workspace /absolute/path/to/agy-workspace < examples/consultation.json
 ```
 
 The input is one UTF-8 JSON object with `question` and optional `context` strings.
@@ -85,9 +85,9 @@ This public package does not install or change a live Hermes profile automatical
 
 Example requests after installation:
 
-> Ask free AGY Flash to review this function. Give me the first reproducible bug and one regression case.
+> Ask free AGY Gemini Helium to review this function. Give me the first reproducible bug and one regression case.
 
-> Ask AGY Flash High for a second opinion on this architecture. Use only the selected design excerpt.
+> Ask AGY Gemini Helium on High for a second opinion on this architecture. Use only the selected design excerpt.
 
 > Ask AGY to explain this sanitized failure trace. Mark assumptions and propose one next check.
 
